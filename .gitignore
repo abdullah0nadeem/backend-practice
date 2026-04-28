@@ -1,0 +1,10 @@
+
+.claude/
+weather_man/__pycache__
+weather_man/.venv
+weather_man/.claude
+
+weather_man_flask/__pycache__
+weather_man_flask/.venv
+weather_man_flask/.claude
+weather_man_flask/data
